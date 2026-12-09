@@ -47,7 +47,7 @@ nav.scroll a{text-decoration:none;white-space:nowrap;flex:none}
   <span class="note">Preliminary results from work in progress; not peer reviewed.</span>
 </header>
 <nav class="scroll" aria-label="Sections">
-  <a href="#summary">Questions</a><a href="#poster">Poster figures</a><a href="#extra">More figures</a><a href="#robust">Robustness</a><a href="#methods">Methods</a><a href="#limits">Limitations</a><a href="#data">Data sources</a>
+  <a href="#summary">Questions</a><a href="#poster">Poster figures</a><a href="#extra">More figures</a><a href="#robust">Robustness</a><a href="#methods">Methods</a><a href="#concl">Conclusions</a><a href="#limits">Limitations</a><a href="#data">Data sources</a>
 </nav>
 </div>
 
@@ -66,7 +66,7 @@ h2{font-size:clamp(22px,2.6vw,28px);margin:0 0 18px;background:var(--bar);color:
 <section class="band" id="summary"><div class="wrap">
   <h2>Research questions and summary</h2>
   <ol class="rq"><li>How do settlement-specific demographics affect the present-day urban-rural gap in PM<sub>2.5</sub>-attributable mortality rate?</li><li>What factors determine the present-day and projected urban-rural gap in PM<sub>2.5</sub>-attributable mortality rates?</li><li>How does dust affect this gap in the future?</li></ol>
-  <p class="lead">PM<sub>2.5</sub> health burdens are usually compared across settlements using national demographic rates, and on that basis PM<sub>2.5</sub> mortality looks like an urban problem. Yet demographics, not only exposure, determine PM<sub>2.5</sub>-attributable mortality rates, and rural populations may be more vulnerable, while policies focus mainly on improving air quality or mitigating emissions rather than on vulnerable communities. With settlement-specific demographics, rural areas have higher mortality rates than non-rural areas at the same PM<sub>2.5</sub> concentration (Figure 2a). In China, the 2015 urban-rural gap reverses from +78 (urban-higher) to &minus;74 (rural-higher) deaths per 100,000: rural China's older age structure (&minus;71) and higher baseline mortality (&minus;84) outweigh urban China's higher exposure (+82), and all six models agree. The rural excess persists under SSP1-2.6 (&minus;62 in 2055, &minus;66 in 2095) as exposure becomes less urban-weighted. In the US, settlement-specific demographics shrink the urban excess from +31 to +5 in 2015, and the gap is about zero by 2095. As anthropogenic PM<sub>2.5</sub> falls, natural dust makes up a growing share of what remains: dust's share of China's PM<sub>2.5</sub>-attributable mortality rises from 4% to 19% by 2095 under SSP1-2.6 while dust concentrations stay roughly flat, because cleaner non-dust air moves dust onto the steeper part of the GEMM curve.</p>
+  <p class="lead">PM<sub>2.5</sub> health burdens are usually compared across settlements using national demographic rates, and on that basis PM<sub>2.5</sub> mortality looks like an urban problem. Yet demographics, not only exposure, determine PM<sub>2.5</sub>-attributable mortality rates, and rural populations may be more vulnerable, while policies focus mainly on improving air quality or mitigating emissions rather than on health access or socioeconomic resources for vulnerable communities. With settlement-specific demographics, rural areas have higher mortality rates than non-rural areas at the same PM<sub>2.5</sub> concentration (Figure 2a). In China, the 2015 urban-rural gap reverses from +78 (urban-higher) to &minus;74 (rural-higher) deaths per 100,000: rural China's older age structure (&minus;71) and higher baseline mortality (&minus;84) outweigh urban China's higher exposure (+82), and all six models agree. The rural excess persists under SSP1-2.6 (&minus;62 in 2055, &minus;66 in 2095) as exposure becomes less urban-weighted. In the US, settlement-specific demographics shrink the urban excess from +31 to +5 in 2015, and the gap is about zero by 2095. As anthropogenic PM<sub>2.5</sub> falls, natural dust makes up a growing share of what remains: dust's share of China's PM<sub>2.5</sub>-attributable mortality rises from 4% to 19% by 2095 under SSP1-2.6 while dust concentrations stay roughly flat, because cleaner non-dust air moves dust onto the steeper part of the GEMM curve.</p>
   <div class="stats">
     <div class="stat"><b>+78 → −74</b><span>China 2015 urban-rural gap, national → settlement-specific demographics (deaths per 100,000)</span></div>
     <div class="stat"><b>+31 → +5</b><span>US 2015 urban-rural gap, same comparison</span></div>
@@ -149,13 +149,23 @@ h3{font-size:20px;margin:34px 0 4px}
   <p>The urban-rural gap is split exactly into non-dust exposure, dust exposure, age structure, and baseline mortality, for 2015, 2055, and 2095. With national demographics the age and baseline terms are zero by construction. Results are computed per model and then averaged; agreement is the number of models sharing the sign of the mean.</p>
 </div></section>
 
+<section class="band" id="concl"><div class="wrap col">
+  <h2>Conclusions</h2>
+  <ul>
+    <li>Demographics, not just exposure, determine which communities bear PM<sub>2.5</sub> health burdens.</li>
+    <li>Using nationally uniform demographic rates can inaccurately estimate the sign of urban-rural inequity.</li>
+    <li>As the air gets cleaner, dust becomes a larger share of the remaining burden, concentrated in rural China and the US Southwest.</li>
+    <li>Policies should target not just anthropogenic emissions controls, but also natural aerosols and the health of vulnerable communities.</li>
+  </ul>
+</div></section>
+
 <section class="band" id="limits"><div class="wrap col">
   <h2>Limitations and next steps</h2>
   <ul>
-    <li>Settlement differences in age and mortality are held at today's values. If they fade linearly by 2100, China's total gap turns urban-higher by 2095 (Figure S3), while the rural dust excess persists (Figure S4).</li>
+    <li>Settlement differences in age and mortality are held constant throughout the century at today's values. If they fade linearly by 2100, China's total gap turns urban-higher by 2095 (Figure S3), while the rural dust excess persists (Figure S4).</li>
     <li>Population projections scale the 2015 map by one national factor per year, so urbanization and internal migration are not represented.</li>
     <li>Dust spread across models is large, with MRI-ESM2-0 dominating China's dust signal.</li>
-    <li>Next steps: as population inputs contain no urbanization, we plan to conduct a sensitivity test with urbanization-aware SSP population (SEDAC for both countries; Chen et al. 2020 for China).</li>
+    <li>Next steps: urbanization sensitivity tests with SEDAC SSP population (both countries) and Chen et al. 2020 (China), since the current population inputs contain no urbanization.</li>
   </ul>
 </div></section>
 
@@ -182,7 +192,7 @@ const poster=[
  ['p_2a_scatter','2a','Scatterplots of present-day, 2015 '+P+' concentration and '+P+'-attributable mortality rates for the US (left) and China (right).','Each small dot is one 0.5° grid cell, colored by settlement class; large circles are class means. CMIP6 six-model mean exposure, settlement-specific demographics, 2015. Crude all-age rate: GEMM deaths at ages 25+ per 100,000 total population. At the same concentration, rural cells have higher mortality rates because rural populations are older and have higher baseline mortality.'],
  ['p_2a','2b','Decompositions of the urban-rural gaps for China, 2015-2095; nationally uniform demographics (left) and settlement-specific demographics (right)','SSP1-2.6, 2015, 2055, and 2095. Crude all-age rate: GEMM deaths at ages 25+ per 100,000 total population; six-model mean. The gap is split into non-dust exposure, dust exposure, age structure, and baseline mortality; dots mark the total gap. Hatched: \u2264 3 of 6 models agree.'],
  ['p_2b','2c','Same decompositions, but for the US','Contiguous US; same years, scenario, and conventions as 2b.'],
- ['p_3','3','Maps of dust-attributable mortality per-decade trends, years 2015-2055','Contiguous US (a) and China (b), SSP1-2.6 and SSP3-7.0, settlement-specific demographics. Crude all-age rate per 100,000 per decade; six-model mean of per-model trends. Stippled: fewer than 5 of 6 models agree on the sign.']
+ ['p_3','3','Maps of dust-attributable mortality rates\u2019 per-decade trends, years 2015-2055','Contiguous US (a) and China (b), SSP1-2.6 and SSP3-7.0, settlement-specific demographics. Crude all-age rate per 100,000 per decade; six-model mean of per-model trends. Stippled: fewer than 5 of 6 models agree on the sign. Under SSP1-2.6, US changes are smaller and model-dependent, and dust mortality rates decrease in the central US, possibly from changes in land-surface conditions or winds.']
 ];
 const extra=[
  ['s2_dumbbell_total','Figure S1','Urban-rural gap in total '+P+' mortality with national (open) and settlement-specific (filled) demographics in 2015, 2055, and 2095, both scenarios. Bars show the range when any one model is dropped; k/6 is the number of models sharing the sign of the mean. China is rural-higher in every period with 6/6 models; the US gap is small and model-dependent.'],
