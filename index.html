@@ -94,7 +94,7 @@ figcaption b{font-weight:700;font-style:normal}
 
 <section class="band" id="extra"><div class="wrap">
   <h2>More figures</h2>
-  <p class="col">Figures that did not fit on the poster: both scenarios, the change since 2015, sensitivity tests, and the dust mechanism.</p>
+  <p class="col">Figures that did not fit on the poster: a closer look at the present-day scatterplot, both scenarios, the change since 2015, sensitivity tests, and the dust mechanism.</p>
   <div id="extraFigs"></div>
 </div></section>
 
@@ -108,7 +108,7 @@ h3{font-size:20px;margin:34px 0 4px}
 </style>
 <section class="band" id="robust"><div class="wrap">
   <h2>Robustness</h2>
-  <p class="col">The 2015 reversal in China and rural China's dust excess hold in every test below. What depends on assumptions is whether China's total rural excess persists after 2015 (Figure S3).</p>
+  <p class="col">The 2015 reversal in China and rural China's dust excess hold in every test below. What depends on assumptions is whether China's total rural excess persists after 2015 (Figure S4).</p>
 
   <h3>2015 urban-rural gap, total PM<sub>2.5</sub> mortality</h3>
   <table class="stack"><thead><tr><th>Method</th><th>China: national → settlement demographics</th><th>US: national → settlement demographics</th></tr></thead><tbody>
@@ -162,7 +162,7 @@ h3{font-size:20px;margin:34px 0 4px}
 <section class="band" id="limits"><div class="wrap col">
   <h2>Limitations and next steps</h2>
   <ul>
-    <li>Settlement differences in age and mortality are held constant throughout the century at today's values. If they fade linearly by 2100, China's total gap turns urban-higher by 2095 (Figure S3), while the rural dust excess persists (Figure S4).</li>
+    <li>Settlement differences in age and mortality are held constant throughout the century at today's values. If they fade linearly by 2100, China's total gap turns urban-higher by 2095 (Figure S4), while the rural dust excess persists (Figure S5).</li>
     <li>Population projections scale the 2015 map by one national factor per year, so urbanization and internal migration are not represented.</li>
     <li>Dust spread across models is large, with MRI-ESM2-0 dominating China's dust signal.</li>
     <li>Next steps: urbanization sensitivity tests with SEDAC SSP population (both countries) and Chen et al. 2020 (China), since the current population inputs contain no urbanization.</li>
@@ -195,14 +195,15 @@ const poster=[
  ['p_3','3','Maps of dust-attributable mortality rates\u2019 per-decade trends, years 2015-2055','Contiguous US (a) and China (b), SSP1-2.6 and SSP3-7.0, settlement-specific demographics. Crude all-age rate per 100,000 per decade; six-model mean of per-model trends. Stippled: fewer than 5 of 6 models agree on the sign. Under SSP1-2.6, US changes are smaller and model-dependent, and dust mortality rates decrease in the central US, possibly from changes in land-surface conditions or winds.']
 ];
 const extra=[
- ['s2_dumbbell_total','Figure S1','Urban-rural gap in total '+P+' mortality with national (open) and settlement-specific (filled) demographics in 2015, 2055, and 2095, both scenarios. Bars show the range when any one model is dropped; k/6 is the number of models sharing the sign of the mean. China is rural-higher in every period with 6/6 models; the US gap is small and model-dependent.'],
- ['s3_change_total','Figure S2','Change since 2015 in the urban-rural gap, total '+P+' mortality, 2055 and 2095, both scenarios. In China, aging widens the rural excess while falling baseline mortality offsets it; the two are large and nearly cancel (SSP1 2095: −203 and +161).'],
- ['s4_converge_total','Figure S3','Sensitivity: settlement-to-national ratios held fixed versus converging linearly to 1 by 2100 (change since 2015, total '+P+'). If settlement differences fade, China\'s gap turns urban-higher by 2095 (SSP1 +38.5, SSP3 +124).'],
- ['s8_converge_dust','Figure S4','Same sensitivity for dust-attributable mortality. Converging demographics narrow China\'s rural dust excess slightly, but the gap stays rural-higher in 2095 (SSP1 −10.0, SSP3 −8.2).'],
- ['s5a','Figure S5','Dust-attributable mortality by settlement class, 2015-2100, both scenarios. Solid: settlement-specific demographics; dashed: national demographics; shading: rural ±1 SD across models. Under SSP1, rural China rises from 16.5 to 48.4 per 100,000.'],
- ['s5b','Figure S6','Dust deaths per µg/m³ of dust. In rural China this rises 3.4× under SSP1 (3.0 → 10.3) but 1.9× under SSP3, while dust concentrations stay roughly flat.'],
- ['s7_gemm_slope','Figure S7','Where each settlement class sits on the GEMM curve in 2015, 2055, and 2095. Cleaner non-dust air under SSP1 moves rural China onto the steeper part of the curve (slope 0.41 → 0.83 percentage points of attributable fraction per µg/m³), so each µg/m³ of dust adds more deaths.'],
- ['s1_baseline','Figure S8','Baseline mortality check, ages 25+: the corrected method (navy, age-standardized) falls smoothly, while the crude rate (dotted) rises with aging. Earlier methods (gray, gold) are shown for comparison.']
+ ['s0_offbranch','Figure S1','Present-day (2015) rural cells in China that fall below the main rural branch of the Figure 2a scatterplot (438 of 3,007 rural cells), colored by how far below it they lie, and where those cells are. Most lie in the desert northwest and along the Himalaya. Some of these off-branch cells sit on China\'s borders (the Himalaya and the far northeast); at 0.5° resolution, a border cell can mix in demographic data, such as baseline mortality, from neighboring countries, which would move it off the branch.'],
+ ['s2_dumbbell_total','Figure S2','Urban-rural gap in total '+P+' mortality with national (open) and settlement-specific (filled) demographics in 2015, 2055, and 2095, both scenarios. Bars show the range when any one model is dropped; k/6 is the number of models sharing the sign of the mean. China is rural-higher in every period with 6/6 models; the US gap is small and model-dependent.'],
+ ['s3_change_total','Figure S3','Change since 2015 in the urban-rural gap, total '+P+' mortality, 2055 and 2095, both scenarios. In China, aging widens the rural excess while falling baseline mortality offsets it; the two are large and nearly cancel (SSP1 2095: −203 and +161).'],
+ ['s4_converge_total','Figure S4','Sensitivity: settlement-to-national ratios held fixed versus converging linearly to 1 by 2100 (change since 2015, total '+P+'). If settlement differences fade, China\'s gap turns urban-higher by 2095 (SSP1 +38.5, SSP3 +124).'],
+ ['s8_converge_dust','Figure S5','Same sensitivity for dust-attributable mortality. Converging demographics narrow China\'s rural dust excess slightly, but the gap stays rural-higher in 2095 (SSP1 −10.0, SSP3 −8.2).'],
+ ['s5a','Figure S6','Dust-attributable mortality by settlement class, 2015-2100, both scenarios. Solid: settlement-specific demographics; dashed: national demographics; shading: rural ±1 SD across models. Under SSP1, rural China rises from 16.5 to 48.4 per 100,000.'],
+ ['s5b','Figure S7','Dust deaths per µg/m³ of dust. In rural China this rises 3.4× under SSP1 (3.0 → 10.3) but 1.9× under SSP3, while dust concentrations stay roughly flat.'],
+ ['s7_gemm_slope','Figure S8','Where each settlement class sits on the GEMM curve in 2015, 2055, and 2095. Cleaner non-dust air under SSP1 moves rural China onto the steeper part of the curve (slope 0.41 → 0.83 percentage points of attributable fraction per µg/m³), so each µg/m³ of dust adds more deaths.'],
+ ['s1_baseline','Figure S9','Baseline mortality check, ages 25+: the corrected method (navy, age-standardized) falls smoothly, while the crude rate (dotted) rises with aging. Earlier methods (gray, gold) are shown for comparison.']
 ];
 const pfig=([f,n,t,d])=>`<figure id="${f}"><a class="plate" href="img/${f}.webp" target="_blank" rel="noopener"><img src="img/${f}.webp" alt="Figure ${n}" loading="lazy"></a><figcaption><b>${n})</b> ${t} <a class="open" href="img/${f}.webp" target="_blank" rel="noopener">Open full size</a></figcaption><details class="fn"><summary>Figure notes</summary><p>${d}</p></details></figure>`;
 const fig=([f,n,c])=>`<figure id="${f}"><a class="plate" href="img/${f}.webp" target="_blank" rel="noopener"><img src="img/${f}.webp" alt="${n}" loading="lazy"></a><figcaption><b>${n}.</b> ${c} <a class="open" href="img/${f}.webp" target="_blank" rel="noopener">Open full size</a></figcaption></figure>`;
